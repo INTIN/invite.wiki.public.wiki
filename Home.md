@@ -1,8 +1,8 @@
 # Dictionary
 
-### Unit = Apartment, Cabin, Common Area & Activity
+* Unit = Apartment, Cabin, Common Area & Activity
 
-### Device = Lock, Heating & Climate
+* Device = Lock, Heating & Climate
 
 Focused endpoints:
 •	POST /booking
