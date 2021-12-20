@@ -27,5 +27,5 @@ POST /guests/{id}/operation/createKey
 2: Delete Key:
 POST /guests/{id}/operation/removeKey
  
-3. Authentication happen via OAuth2 – Grant type = client_credentials:
+3: Authentication happen via OAuth2 – Grant type = client_credentials:
 POST /oauth2/token - (You will receive: «Client_ID» and «Client_Secret» from INTIN Support.)
