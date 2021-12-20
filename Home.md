@@ -4,6 +4,7 @@
 
 * Device = Lock, Heating & Climate
 
+
 # Focused endpoints:
 
 * POST /booking - This creates a booking in Invite – Essentially the only endpoint you'll need, since Invite will automagically handle distribution of keys, etc.
@@ -17,8 +18,8 @@ https://api.stage.visitinvite.com/api-docs/#/Locations/get_locations__id__units
 * When you have a Unit_ID then you can get devices/locks with this call:
 https://api.stage.visitinvite.com/api-docs/#/Units/get_units__id__devices
 
- 
-Example:
+
+#Examples:
 1: Create Key:
 POST /guests/{id}/operation/createKey
  
