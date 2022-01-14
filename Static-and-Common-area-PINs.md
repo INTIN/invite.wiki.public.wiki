@@ -43,9 +43,9 @@ Tables that are related to the temperature API
 
 These PINs are designed for staff personnel. The PINs are set (for max 3 months) on all devices from units which are directly connected with the cluster. When the codes are set, they are send to recipients defined in the `phoneNumbers` property in the request body.
 
-Default SMS part: `A new pin for: {clusterName} has been set. New pin: 111333.`
+Default SMS part: `A new pin for: {clusterName} has been set. New pin: 111333. Common area pins are listed below: {locationName}: 123123.`
 
-![Static pin diagram](https://user-images.githubusercontent.com/22988131/148962685-1c5ea6bc-4670-45da-8a85-a0a93e32b563.jpg)
+![Static pin diagram](https://user-images.githubusercontent.com/22988131/149500657-92a7e327-24af-4f6c-b1c4-f9525813009a.jpg)
 
 ## Common area pin (slot 5)
 
