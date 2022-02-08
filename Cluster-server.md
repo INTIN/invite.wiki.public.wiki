@@ -1,6 +1,7 @@
 # About
 
-Cluster-server is proxy server between inivite-server and adapter-app.
+Cluster-server is proxy server between inivite-server and adapter-app. It receives redis messages from invite-server and pass them to adapter via websocket connection.
+
 ## Apps repositories:
 * Cluster-server: https://github.com/INTIN/invite.clusterserver.
 * Inivite-server: https://github.com/INTIN/invite.backend.
