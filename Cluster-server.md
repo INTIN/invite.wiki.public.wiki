@@ -19,7 +19,7 @@ First you need to add hubId and siteId into hubs table, which allows adapter-app
 
 Hub is whitelisted by 10 minutes or untill first JWT fetch. If you want to generate token again you need to set can_fetch to true again and increase created_at to current timestamp. 
 
-Env files of each application are explained at git repositories, but some of the env variables must be the same at cluster-server and invite-server:
+Env files of each application are explained at git repositories, but some of them must be the same at cluster-server and invite-server:
 * WS_PORT at invite-server must be the same as WS_PORT at cluster-server.
 * WS_SECRET at invite-server must be the same as JWT_SECRET at cluster-server
 
