@@ -51,3 +51,6 @@ POST /oauth2/token - (You will receive: «Client_ID» and «Client_Secret» from
 
 ![image](https://user-images.githubusercontent.com/10920839/153896879-e5188c8b-7e61-4b81-a93f-dfc057e58001.png)
 
+With **Bearer Token** attached you should have no issues w/creating any **Locations/Units/Devices/Bookings, etc.**
+
+For any other requests please send us an e-mail at: tech@visitinvite.com
