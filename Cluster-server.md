@@ -35,4 +35,7 @@ Adapter-app can be installed on hub only by Futurehome support, for local usage 
 `MQTT_SERVER_URL=tcp://username:password@hub_ip_adress:1884`.
 5. Adapter-app should now be able connect to local Futurehome hub.
 
+## Futurehome manual:
+[Manual](https://support.futurehome.no/hc/en-no/articles/360033256491-Local-API-access-over-MQTT-Beta-)
+
 
