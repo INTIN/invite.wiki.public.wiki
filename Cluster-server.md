@@ -24,4 +24,15 @@ Env files of each application are explained at git repositories, but some of the
 * WS_PORT at invite-server must be the same as WS_PORT at cluster-server.
 * WS_SECRET at invite-server must be the same as JWT_SECRET at cluster-server
 
+# Futurehome hub connection:
+Adapter-app can be installed on hub only by Futurehome support, for local usage of hub we need to run Adapter-app on our machine and connect to the hub by MQTT protocol. 
+
+## How to connect Adapter-app to local hub:
+1. You need to be able to manage hub in Futurehome application.
+2. Go to Futurehome application -> settings -> household -> HUB SETTINGS -> LOCAL API SETUP and setup username and password for MQTT connection. This step also opens port 1884 on your hub.
+3. Go to your router -> settings -> connected_devices or use one of network analyzer to find hub's ip address.
+4. Use credentials from #2 and ip address from #3 and save them in Adapter-app's .env file in field: 'MQTT_SERVER_URL', example:
+`MQTT_SERVER_URL=tcp://username:password@hub_ip_adress:1884`.
+5. Adapter-app should now be able connect to local Futurehome hub.
+
 
