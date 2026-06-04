@@ -1,73 +1,73 @@
 # Salto Space
 
-## Oppsett av kommunikasjon mellom Invite og Salto Space
+## Setting Up Communication Between Invite and Salto Space
 
-For at kommunikasjonen mellom Invite og Salto Space skal fungere, må Salto Space-serveren være tilgjengelig fra internett når oppsettet er fullført.
+For communication between Invite and Salto Space to work, the Salto Space server must be accessible from the internet once the setup is complete.
 
-### Oppgaver som montør kan bistå med
+### Tasks an Installer Can Assist With
 
-#### Verifisere at SHIP-modulen er aktivert på Salto Space-serveren
+#### Verify That the SHIP Module Is Enabled on the Salto Space Server
 
-* Logg inn via Salto Space-webgrensesnittet.
-* Gå til **System → Systeminnstillinger → SHIP Server**.
-* Dersom valget **SHIP Server** ikke finnes under Systeminnstillinger, må modulen bestilles fra Salto.
+* Log in through the Salto Space web interface.
+* Navigate to **System → System Settings → SHIP Server**.
+* If the **SHIP Server** option is not available under System Settings, the module must be ordered from Salto.
 
-#### Aktivere HTTPS/TLS i ProAccess Space Configurator
+#### Enable HTTPS/TLS in ProAccess Space Configurator
 
-For sikker kommunikasjon mellom Invite og Salto Space anbefales det å aktivere HTTPS/TLS.
+To ensure secure communication between Invite and Salto Space, enabling HTTPS/TLS is recommended.
 
-* Åpne **ProAccess Space Configurator** på Salto Space-serveren.
-* Velg fanen **Porter for service**.
-* Kryss av for **Bruk HTTPS**.
-* Dersom det ikke finnes et gyldig sertifikat i nedtrekkslisten:
+* Open **ProAccess Space Configurator** on the Salto Space server.
+* Select the **Service Ports** tab.
+* Check **Use HTTPS**.
+* If no valid certificate is available in the dropdown list:
 
-  * Klikk på knappen **Selv-signert** for å opprette et sertifikat.
-  * Velg det nye sertifikatet fra listen.
-* Gå tilbake til **Egenskaper for Service**.
-* Start tjenesten på nytt:
+  * Click the **Self-Signed** button to create a certificate.
+  * Select the newly created certificate from the list.
+* Return to **Service Properties**.
+* Restart the service:
 
-  * Klikk **Stop** og vent til tjenesten har stoppet.
-  * Klikk deretter **Start**.
+  * Click **Stop** and wait until the service has stopped.
+  * Then click **Start**.
 
-#### Åpne port 8100
+#### Open Port 8100
 
-* Åpne port **8100** i Windows-brannmuren på Salto Space-serveren.
+* Open port **8100** in the Windows Firewall on the Salto Space server.
 
-### Oppgaver som må utføres av IT-leverandør
+### Tasks That Must Be Performed by the IT Provider
 
-* Opprette et domenenavn eller en fast offentlig IP-adresse som Invite kan benytte for å nå Salto Space-serveren.
-* Sørge for at Salto Space er tilgjengelig fra internett på port **8100**.
-* Konfigurere eventuell NAT/portvideresending og nødvendige brannmurregler.
-* Dersom IP-filtrering eller brannmurregler benyttes, må følgende IP-adresser hvitelistes:
+* Create a domain name or assign a static public IP address that Invite can use to access the Salto Space server.
+* Ensure that Salto Space is accessible from the internet on port **8100**.
+* Configure any required NAT/port forwarding and firewall rules.
+* If IP filtering or firewall rules are used, the following IP addresses must be whitelisted:
 
-  * 52.51.108.115 (AWS Irland)
-  * 54.217.126.11 (AWS Irland)
-  * 18.200.112.98 (AWS Irland)
-  * 62.50.172.213 (Invite-kontoret)
+  * 52.51.108.115 (AWS Ireland)
+  * 54.217.126.11 (AWS Ireland)
+  * 18.200.112.98 (AWS Ireland)
+  * 62.50.172.213 (Invite office)
 
-### Informasjon som må sendes til Invite
+### Information That Must Be Sent to Invite
 
-Når oppsettet er fullført, trenger vi følgende informasjon:
+Once the setup is complete, we require the following information:
 
-* Domenenavn eller offentlig IP-adresse for Salto Space-serveren.
-* En bruker i Salto Space med tilgang til webgrensesnittet, slik at Invite kan logge inn ved behov.
+* The domain name or public IP address of the Salto Space server.
+* A Salto Space user account with access to the web interface, so that Invite can log in when needed.
 
-### Viktig før informasjon sendes til Invite
+### Important Before Sending Information to Invite
 
-Før oppsettet meldes ferdig til Invite, må kunden eller IT-leverandøren verifisere at Salto Space er tilgjengelig fra internett via det oppgitte domenenavnet eller den offentlige IP-adressen. Dette bidrar til å unngå forsinkelser som følge av ufullstendige oppsett.
+Before notifying Invite that the setup is complete, the customer or IT provider must verify that Salto Space is accessible from the internet using the provided domain name or public IP address. This helps avoid delays caused by incomplete configurations.
 
-En enkel måte å teste dette på er å koble mobilen fra Wi-Fi og åpne domenenavnet eller den offentlige IP-adressen i nettleseren. Dersom innloggingssiden til Salto Space vises, er tjenesten tilgjengelig fra internett.
+A simple way to test this is to disconnect a mobile phone from Wi-Fi and open the domain name or public IP address in a web browser. If the Salto Space login page is displayed, the service is accessible from the internet.
 
-### Opprette bruker til Invite i Salto Space
+### Create an Invite User in Salto Space
 
-Opprett en egen bruker til Invite i Salto Space med nødvendige rettigheter for support og integrasjon.
+Create a dedicated user account for Invite in Salto Space with the necessary permissions for support and integration.
 
-Det er viktig at brukeren konfigureres slik at passord må endres ved første innlogging.
+It is important that the account is configured so that the password must be changed at first login.
 
-For å legge til en ny operatør:
+To add a new operator:
 
-* Gå til **System → Operatører**.
-* Klikk **Legg til** nederst i høyre hjørne.
-* Fyll ut nødvendige felter.
-* Kryss av for **Endre passord ved neste innlogging**.
-* Send brukernavn og passord til Invite.
+* Navigate to **System → Operators**.
+* Click **Add** in the lower-right corner.
+* Complete the required fields.
+* Check **Change password at next login**.
+* Send the username and password to Invite.
